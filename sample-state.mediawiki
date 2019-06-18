@@ -160,7 +160,7 @@
         id: 521,
         userId: 4,
         roleId: 466
-      },
+      }
     },
     dmConversations: {
       653: {
@@ -211,7 +211,7 @@
         messagableId: 384,
         messagableType: "Channel",
         createdAt: "02/09/2001 10:48 UTC +0"
-      },
+      }
     }
   }
  }
