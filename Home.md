@@ -1,1 +1,9 @@
-Welcome to the aA-Project wiki!
+Welcome to the Discord Clone wiki!
+
+# Discord Clone Proposal
+
++ [MVP List](mvp-list)
++ [Backend Routes](backend-routes)
++ [Frontend Routes](frontend-routes)
++ [Sample State](sample-state)
++ [Schema](Schema)
