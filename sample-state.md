@@ -1,4 +1,5 @@
- {
+ ```
+{
   entities: {
     users: {
       4: {
@@ -213,5 +214,15 @@
         createdAt: "02/09/2001 10:48 UTC +0"
       }
     }
+  },
+  session: {
+    id: 25
+  },
+  errors: [],
+  ui: {
+    focus: {
+      server: 10,
+      channel: 299
+    }
   }
- }
+}
