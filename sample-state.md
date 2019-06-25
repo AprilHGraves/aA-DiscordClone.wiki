@@ -221,8 +221,9 @@
   errors: [],
   ui: {
     focus: {
-      server: 10,
-      channel: 299
+      @me: undefined,
+      10: 299,
+      79: 385
     }
   }
 }
