@@ -58,6 +58,7 @@
 | `uses`            | integer   | not null                  |
 | `max_uses`        | integer   |                           |
 | `expire_date`     | datetime  |                           |
+| `inviter_id`      | integer   | not null, indexed         |
 | `server_id`       | integer   | not null, indexed         |
 | `channel_id`      | integer   | not null, indexed         |
 | `created_at`      | datetime  | not null                  |
