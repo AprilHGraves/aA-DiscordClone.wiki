@@ -12,7 +12,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `server_id`, unique: true
++ index on `tag`, unique: true
 + index on `email`, unique: true
 + index on `session_token`, unique: true
 + has_many :server_memberships
@@ -49,6 +49,23 @@
 + index on `server_id`
 + belongs_to :user 
 + belongs_to :server
+
+## `server_invites`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `code`            | string    | not null, indexed, unique |
+| `uses`            | integer   | not null                  |
+| `max_uses`        | integer   |                           |
+| `expire_date`     | datetime  |                           |
+| `server_id`       | integer   | not null, indexed         |
+| `channel_id`      | integer   | not null, indexed         |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ index on `server_id`
++ index on `channel_id`
++ index on `code`, unique: true
 
 ## `channels`
 | column name       | data type | details                   |
